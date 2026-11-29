@@ -1,4 +1,5 @@
-[![Deploy static site](https://img.shields.io/badge/Deploy%20static%20site-passing-yellow?logo=githubactions&logoColor=white)](https://github.com/falconxbm82-ux/site-cicd/actions)
-
+steps:
+  - name: Wait (для демонстрации жёлтого бейджа)
+    run: sleep 60
 # site-cicd
 Автодеплой через GitHub Actions
