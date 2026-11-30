@@ -1,4 +1,4 @@
-- run: exit 1
+
 name: Deploy static site # название workflow (видно на вкладке Actions)
 
 on:
@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+      - name: Wait for badge demonstration
+        run: sleep 120
       # Шаг 2. Подготовить окружение GitHub Pages
       - name: Setup Pages
         uses: actions/configure-pages@v5
